@@ -14,4 +14,4 @@ Lab00 - [Routing and Windows](https://github.com/EnlightenedMint/TJ265/wiki/Lab0
 
 LabNM - 
 
-DHCP - https://github.com/EnlightenedMint/TJ265/wiki/DHCP
+DHCP - [Setting up DHCP on AD](https://github.com/EnlightenedMint/TJ265/wiki/DHCP)
