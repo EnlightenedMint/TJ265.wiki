@@ -6,3 +6,11 @@ Welcome to the TJ265 wiki!
 `This week we set our base environment up. We used Server Core to set the Active Directory up instead of the Windows Server GUI.`
 
 Lab00 - [Routing and Windows](https://github.com/EnlightenedMint/TJ265/wiki/Lab00:-Routing-and-Windows)
+
+# Week 2:
+
+***
+'This week we set up DHCP on either our AD01 or fw01, I chose the former. We also set up network management and we started working on our network management project.'
+
+LabNM - 
+DHCP - 
