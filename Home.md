@@ -12,4 +12,6 @@ Lab00 - [Routing and Windows](https://github.com/EnlightenedMint/TJ265/wiki/Lab0
 ***
 `This week we set up DHCP on either our AD01 or fw01, I chose the former. We also set up network management and we started working on our network management project.`
 
-LabNM - DHCP - 
+LabNM - 
+
+DHCP - https://github.com/EnlightenedMint/TJ265/wiki/DHCP
