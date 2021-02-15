@@ -15,3 +15,10 @@ Lab00 - [Routing and Windows](https://github.com/EnlightenedMint/TJ265/wiki/Lab0
 LabNM - [SNMP](https://github.com/EnlightenedMint/TJ265/wiki/Lab:-Network-Management)
 
 DHCP - [Setting up DHCP on AD](https://github.com/EnlightenedMint/TJ265/wiki/DHCP)
+
+# Week 3:
+
+***
+`This week we set up VMs on Amazon's EC2`
+
+EC2 - 
