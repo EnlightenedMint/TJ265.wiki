@@ -21,4 +21,4 @@ DHCP - [Setting up DHCP on AD](https://github.com/EnlightenedMint/TJ265/wiki/DHC
 ***
 `This week we set up VMs on Amazon's EC2`
 
-EC2 - 
+EC2 - [EC2 LAB](https://github.com/EnlightenedMint/TJ265/wiki/EC2)
