@@ -50,5 +50,5 @@ Add wks1 to your inventory under the windows category and rerun the win_ping.  Y
 
 ***
 ### Software deployment using win_chocolatey:
-
+Construct a new playbook within the roles directory called [windows_software.yml](https://imgur.com/a/bwIVEqo)
 
