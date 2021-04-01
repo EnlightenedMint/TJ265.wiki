@@ -1,0 +1,1 @@
+1. On each machine, do the following:
